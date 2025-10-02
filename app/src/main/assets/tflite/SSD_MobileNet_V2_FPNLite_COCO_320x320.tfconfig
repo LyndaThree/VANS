@@ -1,0 +1,1 @@
+{"isQuantized":false,"isTiny":false,"modelFilename":"SSD_MobileNet_V2_FPNLite_COCO_320x320.tflite","name":"COCO (SSD, MobileNet v2, FPNLite, 320x)","algorithm":"SSD"}

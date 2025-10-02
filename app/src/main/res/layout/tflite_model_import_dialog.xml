@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="Model:"/>
+
+        <TextView
+            android:id="@+id/tv_model_file"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="5dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/gray"
+            android:singleLine="true"
+            android:ellipsize="start"/>
+
+        <ImageButton
+            android:id="@+id/btn_model_file"
+            style="@style/darkButton"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:padding="7dp"
+            android:src="@drawable/ic_folder"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:layout_marginEnd="10dp"
+            android:text="Labels:"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:text="Embedded:"/>
+
+        <CheckBox
+            android:id="@+id/cbox_labels"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:checked="true"/>
+
+        <TextView
+            android:id="@+id/tv_label_file"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="5dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/gray"
+            android:singleLine="true"
+            android:ellipsize="start"
+            android:visibility="invisible"/>
+
+        <ImageButton
+            android:id="@+id/btn_label_file"
+            style="@style/darkButton"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:padding="7dp"
+            android:src="@drawable/ic_folder"
+            android:visibility="invisible"/>
+
+    </LinearLayout>
+
+</LinearLayout>

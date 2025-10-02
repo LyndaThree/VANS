@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VANS Overlay</string>
+    <string name="app_desc">The Video AI Neural-Network System (VANS) Overlay plugin adds object detection and other related capabilities to the ATAK video player.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="toggle_all">Toggle All</string>
+    <string name="class_filter_title">Detected Class Filter</string>
+    <string name="min_confidence_title">Set Minimum Confidence</string>
+    <string name="reset_to_default">Reset To Default</string>
+    <string name="gpu_warning_title">GPU USAGE WARNING</string>
+    <string name="gpu_warning_message">Using GPU Processing can cause lag in ATAK. Proceed? </string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="select_processor">Select Processor</string>
+</resources>

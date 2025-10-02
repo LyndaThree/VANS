@@ -1,0 +1,1 @@
+{"isQuantized":false,"isTiny":true,"modelFilename":"tiny_yolo-Elements-VisDrone_w800_h800_d0_c12_train_best-fp32_embed.tflite","name":"Elements VisDrone (Tiny-YOLO, FP32, 800x)","algorithm":"YOLOv4"}

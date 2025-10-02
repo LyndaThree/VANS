@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_object_detection_toggle"
+        android:title="Object Detection"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/menu_object_detection_select_model"
+        android:title="Select model"/>
+    <item
+        android:id="@+id/menu_object_detection_class_filter"
+        android:title="@string/class_filter_title"/>
+    <item
+        android:id="@+id/menu_object_detection_edit_confidence"
+        android:title="@string/min_confidence_title"/>
+    <item
+        android:id="@+id/menu_object_detection_select_processor"
+        android:title="@string/select_processor"/>
+
+    <item android:title="Manage models">
+        <menu>
+            <item
+                android:id="@+id/menu_object_detection_import_model"
+                android:title="Import model"/>
+<!--            <item-->
+<!--                android:id="@+id/menu_object_detection_edit_model"-->
+<!--                android:title="Edit model"/>-->
+            <item
+                android:id="@+id/menu_object_detection_delete_model"
+                android:title="Delete model"/>
+        </menu>
+    </item>
+</menu>

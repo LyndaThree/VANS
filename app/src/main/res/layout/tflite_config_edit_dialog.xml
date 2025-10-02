@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:text="Algorithm:"
+            android:layout_marginEnd="10dp"/>
+
+        <LinearLayout
+            android:id="@+id/spin_algorithm_button"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            style="@style/customSpinner"
+            android:layout_marginEnd="10dp">
+
+            <com.atakmap.android.gui.PluginSpinner
+                android:id="@+id/spin_algorithm"
+                android:layout_width="80dp"
+                android:background="@color/transparent"
+                android:layout_height="match_parent"
+                android:clickable="false"/>
+
+            <ImageView
+                android:src="@drawable/ic_menu"
+                android:layout_width="17dp"
+                android:layout_height="17dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/view_version_controls"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:visibility="invisible">
+
+            <ImageButton
+                android:id="@+id/btn_yolo_minus"
+                style="@style/transparent_button"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:padding="7dp"
+                android:src="@drawable/ic_menu_minus"/>
+
+            <TextView
+                android:layout_width="15dp"
+                android:layout_height="match_parent"
+                android:gravity="end|center_vertical"
+                android:textSize="18sp"
+                android:text="v"/>
+
+            <TextView
+                android:id="@+id/tv_version"
+                android:layout_width="15dp"
+                android:layout_height="match_parent"
+                android:gravity="start|center_vertical"
+                android:textSize="18sp"
+                android:text="4"/>
+
+            <ImageButton
+                android:id="@+id/btn_yolo_plus"
+                style="@style/transparent_button"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:padding="7dp"
+                android:src="@drawable/ic_menu_plus"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="Quantized: "/>
+
+        <CheckBox
+            android:id="@+id/cbox_quantized"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:layout_marginStart="20dp"
+            android:text="Tiny:"/>
+
+        <CheckBox
+            android:id="@+id/cbox_tiny"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"/>
+
+    </LinearLayout>
+
+</LinearLayout>

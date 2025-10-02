@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.atakmap.android.gui.PanPreferenceCategory
+        android:key="com.atakmap.android.vans.preferences.object_detection_category"
+        android:title="Object Detection" />
+
+    <com.atakmap.android.gui.PanCheckBoxPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_enabled"
+        android:title="Enable Object Detection"
+        android:summary="When checked, object detection will be enabled on the video player."
+        android:defaultValue="false" />
+
+    <com.atakmap.android.gui.PanEditTextPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_interval"
+        android:title="Detection Interval"
+        android:summary="Defines how frequently to run the object detection process."
+        android:defaultValue="250"
+        android:inputType="number"
+        android:dialogTitle="Enter a positive non-zero integer (default: 250)" />
+
+    <com.atakmap.android.gui.PanEditTextPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_max_error_streak"
+        android:title="Maximum Error Streak"
+        android:summary="Defines how many consecutive cycles an error must occur before object detection is automatically stopped. If set to zero, this feature will be disabled."
+        android:defaultValue="10"
+        android:inputType="number"
+        android:dialogTitle="Enter a positive integer or 0 (default: 10)" />
+
+    <com.atakmap.android.gui.PanListPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_config_filename"
+        android:title="Object Detection Model"
+        android:summary="Select which TFLite model to use" />
+
+    <com.atakmap.android.gui.PanPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_config_filename_import"
+        android:title="Import an Object Detection Model"
+        android:summary="Import a TFLite model from the file system." />
+
+    <com.atakmap.android.gui.PanPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_config_filename_delete"
+        android:title="Delete an Imported Model"
+        android:summary="Delete a user-imported model." />
+
+    <com.atakmap.android.gui.PanCheckBoxPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_mapshot_enabled"
+        android:title="Mapshot When Object Detected"
+        android:summary="When checked, a mapshot will be placed when an object is detected."
+        android:defaultValue="false" />
+
+    <com.atakmap.android.gui.PanCheckBoxPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_mapshot_broadcast"
+        android:title="Broadcast Mapshots"
+        android:summary="When checked, object detection mapshots will be broadcast over the network."
+        android:defaultValue="false" />
+
+    <com.atakmap.android.gui.PanCheckBoxPreference
+        android:key="com.atakmap.android.vans.preferences.object_detection_vibrate"
+        android:title="Vibrate When Object Detected"
+        android:summary="When checked, the device will vibrate when an object is detected."
+        android:defaultValue="false" />
+
+</PreferenceScreen>

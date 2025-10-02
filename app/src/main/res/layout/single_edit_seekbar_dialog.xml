@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="3dp"
+    android:paddingEnd="3dp">
+
+    <SeekBar
+        android:id="@+id/single_seekbar"
+        android:layout_height="@dimen/button_size"
+        android:layout_width="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/single_seekbar_value"
+        android:layout_margin="4dp"
+        />
+
+    <EditText
+        android:id="@+id/single_seekbar_value"
+        android:layout_height="@dimen/button_size"
+        android:layout_width="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignTop="@id/single_seekbar"
+        android:layout_alignBottom="@id/single_seekbar"
+        android:layout_marginEnd="4dp"
+        android:layout_marginStart="4dp"
+        android:text="100"
+        />
+
+</RelativeLayout>

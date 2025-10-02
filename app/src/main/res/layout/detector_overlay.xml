@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.atakmap.android.vans.tflite.overlay.OverlayView
+        android:id="@+id/detection_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/transparent" />
+
+    <ImageButton
+        android:id="@+id/menu_btn"
+        android:src="@drawable/ic_object_detection"
+        style="@style/darkButton"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="66dp"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:padding="6dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitCenter"
+        android:contentDescription="Object detection menu button" />
+
+</RelativeLayout>
